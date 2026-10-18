@@ -76,6 +76,15 @@
           "value": "public, max-age=0, must-revalidate"
         }
       ]
+    },
+    {
+      "source": "/cd8c8aca268147cda8442105b45100dc.txt",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
     }
   ],
   "buildCommand": "node favicon-build.mjs",

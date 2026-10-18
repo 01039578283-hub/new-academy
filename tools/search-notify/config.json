@@ -1,0 +1,8 @@
+{
+  "host": "xn--z92bu9jx8cwzc.com",
+  "keyFile": "cd8c8aca268147cda8442105b45100dc.txt",
+  "endpoint": "https://searchadvisor.naver.com/indexnow",
+  "installedAt": "2026-10-19",
+  "baselineCommit": "a5dc8785645bae61dec92212d951c62c10ebda3f",
+  "maxBatch": 30
+}
