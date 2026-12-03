@@ -194,6 +194,9 @@ def main():
     host, project = sys.argv[1:3]
     config = json.loads(Path("vercel.json").read_text(encoding="utf-8-sig"))
     output = Path(".public-release")
+    not_found = output / "404.html"
+    if output.is_dir() and not not_found.exists():
+        not_found.write_text('<!doctype html>\n<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">\n<title>페이지를 찾을 수 없습니다</title>\n<main><h1>페이지를 찾을 수 없습니다</h1><p>주소를 확인하거나 홈페이지에서 필요한 정보를 찾아보세요.</p><a href="/">홈페이지로 돌아가기</a></main>\n</html>\n', encoding="utf-8")
     controls, urls = prepare(config, output, host, project)
     for name, content in controls.items():
         (output / name).write_text(content, encoding="utf-8", newline="\n")
