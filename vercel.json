@@ -170,5 +170,6 @@
       "destination": "https://xn--z92bu9jx8cwzc.com/%EC%84%A0%EC%83%9D%EB%8B%98%EC%B0%BE%EA%B8%B0/%EC%86%A1%EB%8F%84%EC%A0%90%28W%2B%29/",
       "permanent": true
     }
-  ]
+  ],
+  "git": {"deploymentEnabled": false}
 }
